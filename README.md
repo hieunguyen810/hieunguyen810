@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Hieu
-- 👀 I have 5 years of experience as a software engineer
+- 👀 I have 6 years of experience as a software engineer
 - 🌱 Interest in DevOps, web application developing, machine learning, cyber security, cooking, animation and gardening.
 
 ### Connect with me:
@@ -11,7 +11,6 @@ Email: trihieu08101999@gmail.com
 
 ### Languages and Tools:
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
 <img align="left" alt="Python" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" /><img align="left" alt="Tensorflow" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/tensorflow/tensorflow-original.svg" />
 <img align="left" alt="Oracle" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/oracle/oracle-original.svg" />
 <img align="left" alt="Java" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" /><img align="left" alt="Java" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" />
@@ -27,7 +26,7 @@ Email: trihieu08101999@gmail.com
 <img align="left" alt="Jenkins" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/jenkins/jenkins-original.svg" />
 <img align="left" alt="Kubernetes" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-plain.svg" />
 <img align="left" alt="PostgreSQL" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="AWS" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" />
+<img align="left" alt="AWS" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg](https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original.svg" />
 <br />
 <br />
 
